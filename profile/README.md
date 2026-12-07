@@ -139,5 +139,5 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Tamil-Literary-Association/.github/main/profile/assets/logo.png" alt="TLA crest" width="64" /><br />
-  <sub>The website pictures on this page are captured automatically from tlauom.com every week. Last captured <!--captured-->30 November 2026<!--/captured-->.</sub>
+  <sub>The website pictures on this page are captured automatically from tlauom.com every week. Last captured <!--captured-->7 December 2026<!--/captured-->.</sub>
 </p>
